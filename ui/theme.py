@@ -1,0 +1,15 @@
+"""Shared color palette for the desktop interface."""
+
+BG = "#FFFFFF"
+WHITE = "#FFFFFF"
+INK = "#111827"
+MUTED = "#697586"
+BLUE = "#0878F9"
+NAVY = "#F5F7FA"
+PALE = "#E8F1FF"
+GREEN = "#18876A"
+ORANGE = "#B96B1F"
+RED = "#C74440"
+BORDER = "#DDE3EA"
+SIDEBAR_TEXT = "#263449"
+
